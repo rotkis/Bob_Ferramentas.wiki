@@ -16,3 +16,10 @@ Entre as funcionalidades essenciais do produto estão:
 </ul>
 
 O grande diferencial do Bob Ferramentas está na proposta de acesso simplificado a ferramentas por meio de um modelo de uso pontual, atendendo a demandas rápidas com um custo muito menor do que a compra de equipamentos — promovendo assim o consumo consciente e o uso compartilhado de recursos.
+
+Desenvolvedores:
+<br>
+Aline Rocha de Jesus   RA: 22.123.106-1 <br>
+Arthur Carvalho Rotkis RA: 22.123.116-0 <br>
+Bianca Silva Oliveira  RA: 22.123.113-7 <br>
+Felipe Brum Pereira    RA: 22.123.112-9
